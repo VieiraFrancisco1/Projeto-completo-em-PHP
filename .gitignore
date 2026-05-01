@@ -1,0 +1,20 @@
+# Ignorar arquivos de sistema e IDEs
+.DS_Store
+Thumbs.db
+
+# Ignorar arquivos de configuração local
+.env
+.env.*
+
+# Ignorar caches e logs
+*.log
+*.cache
+*.tmp
+*.bak
+
+# Ignorar pastas de IDE/editor
+.vscode/
+.idea/
+
+# Ignorar dependências de frontend (não usadas, mas seguro)
+node_modules/
